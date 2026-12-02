@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cemil Meriç Fen Lisesi E-Dergi</title>
+    <link rel="stylesheet" href="tasarım.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="logo">CMFL</div>
+        <h1>CEMİL MERİÇ FEN LİSESİ</h1>
+        <h2>E-DERGİ</h2>
+        <p>Bilginin, bilimin ve eğlencenin buluşma noktası!</p>
+    </header>
+
+    <nav>
+        <a href="#anasayfa">Ana Sayfa</a>
+        <a href="#dergi">E-Dergi</a>
+        <a href="#oyunlar">Oyun Merkezi</a>
+        <a href="#soru">Ödüllü Soru</a>
+        <a href="#puanlar">Liderlik</a>
+    </nav>
+
+    <main id="anasayfa">
+
+        <section class="welcome">
+            <h2>Merhaba, Genç Bilim İnsanları! 🚀</h2>
+            <p>
+                Okulumuzun dijital dünyasına hoş geldiniz.
+                Yeni yazıları keşfedin, oyunları oynayın
+                ve bilginizi ödüllü sorularla test edin!
+            </p>
+        </section>
+
+        <section id="dergi">
+            <h2>📚 E-Dergimiz</h2>
+            <div class="card">
+                <h3>Okulumuzdan Haberler</h3>
+                <p>Burada okul haberleri, etkinlikler ve makaleler yayınlanacak.</p>
+            </div>
+        </section>
+
+        <section id="oyunlar">
+            <h2>🎮 Oyun Merkezi</h2>
+
+            <div class="cards">
+                <div class="card game">
+                    <h3>🔢 Sudoku</h3>
+                    <p>Zekânı ve mantığını test et!</p>
+                    <button onclick="showMessage('Sudoku')">Sudokuya Git</button>
+                </div>
+
+                <div class="card game">
+                    <h3>♟️ Satranç</h3>
+                    <p>Stratejini konuştur!</p>
+                    <button onclick="showMessage('Satranç')">Satranç</button>
+                </div>
+
+                <div class="card game">
+                    <h3>⚫ Dama</h3>
+                    <p>Rakibine karşı mücadele et!</p>
+                    <button onclick="showMessage('Dama')">Dama</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="soru">
+            <h2>🏆 Haftanın Ödüllü Sorusu</h2>
+
+            <div class="card question">
+                <h3>Örnek Soru</h3>
+                <p>Güneş sistemindeki en büyük gezegen hangisidir?</p>
+
+                <input id="answer" type="text"
+                    placeholder="Cevabını buraya yaz...">
+
+                <button onclick="checkAnswer()">Cevabı Gönder</button>
+
+                <p id="result"></p>
+            </div>
+        </section>
+
+        <section id="puanlar">
+            <h2>🥇 Liderlik Tablosu</h2>
+            <div class="card">
+                <p>Öğrencilerin puanları burada gösterilecek.</p>
+                <p>Henüz puan kaydı bulunmuyor.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Cemil Meriç Fen Lisesi E-Dergi</p>
+        <p>Bilgiyle geleceğe!</p>
+    </footer>
+
+    <script src="javascirpts.js"></script>
+</body>
+</html>
